@@ -1,0 +1,83 @@
+
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #121212;
+    --btn-color: #66b2ff;
+    --dark-bg: #1f1f1f;
+}
+/* body {
+    background-color: var(--bg-color);
+    color: var(--text-color)
+} */
+
+
+.hero {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.hero-text p {
+    padding: 10px 0;
+}
+
+.hero-img {
+    width: 200px;
+    height: 240px;
+    margin-top: 20px;
+    border-radius: 50%;
+}
+
+.navbar {
+    background-color: var(--bg-color)
+}
+
+.navbar-brand {
+    color: var(--text-color);
+}
+footer{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+body.dark {
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
+
+
+body.dark .navbar {
+    background-color: var(--dark-bg);
+}
+
+body.dark .navbar-toggler {
+    background-color: var(--bg-color);
+}
+
+
+body.dark .navbar-brand,
+body.dark .nav-link {
+    color: var(--bg-color)
+}
+
+
+body.dark .btn {
+    background-color: var(--btn-color);
+    border-color: var(--btn-color);
+}
+
+body.dark .card{background-color: var(--dark-bg);
+color: var(--bg-color);}
+
+body.dark .form-control{
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
+
+body.dark ::placeholder{color: var(--bg-color);}
+
+body.dark footer{
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
